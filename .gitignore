@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+tgfenv/
+data/
+*.sqlite
+*.log
+users_data.json
