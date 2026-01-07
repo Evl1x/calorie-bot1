@@ -1,10 +1,9 @@
-.env
-__pycache__/
-*.pyc
-.venv/
+  .env
 venv/
 tgfenv/
+__pycache__/
+*.pyc
 data/
-*.sqlite
-*.log
-users_data.json
+run.log
+import_trace.log
+
